@@ -13,6 +13,7 @@ permalink: /people/
     <h2>{{ pi.name }}</h2>
     <p class="meta">{{ pi.role }}</p>
     <p>{{ pi.bio }}</p>
+    {% if pi.service %}<ul class="pi-service">{% for x in pi.service %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
     <p><a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="mailto:{{ site.email2 }}">{{ site.email2 }}</a> · <a href="{{ site.scholar }}">Google Scholar</a> · <a href="{{ site.linkedin }}">LinkedIn</a> · <a href="{{ site.mse_profile }}">U of T profile</a></p>
   </div>
 </div>
