@@ -1,0 +1,57 @@
+---
+layout: page
+title: People
+eyebrow: Our team
+lede: "Chemists, materials scientists and engineers working together on light, nanocrystals and medicine."
+permalink: /people/
+---
+{% assign pi = site.data.people.pi %}
+<div class="pi" style="margin-top:24px">
+  <img src="{% if pi.photo contains '://' %}{{ pi.photo }}{% else %}{{ pi.photo | relative_url }}{% endif %}" alt="{{ pi.name }}">
+  <div>
+    <p class="eyebrow">Principal Investigator</p>
+    <h2>{{ pi.name }}</h2>
+    <p class="meta">{{ pi.role }}</p>
+    <p>{{ pi.bio }}</p>
+    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="mailto:{{ site.email2 }}">{{ site.email2 }}</a> · <a href="{{ site.scholar }}">Google Scholar</a> · <a href="{{ site.linkedin }}">LinkedIn</a> · <a href="{{ site.mse_profile }}">U of T profile</a></p>
+  </div>
+</div>
+
+<h2>Graduate students</h2>
+<div class="grid grid-4">
+{% for m in site.data.people.graduate %}
+    <div class="card person">
+      {% if m.photo %}<img class="avatar" src="{{ m.photo }}" alt="{{ m.name }}">{% else %}<div class="avatar">{{ m.name | slice: 0 }}</div>{% endif %}
+      <h3>{{ m.name }}</h3>{% if m.role %}<p>{{ m.role }}</p>{% endif %}
+    </div>
+{% endfor %}
+</div>
+
+{% if site.data.people.undergraduate and site.data.people.undergraduate.size > 0 %}
+<h2>Undergraduate Researchers</h2>
+<div class="grid grid-4">
+{% for m in site.data.people.undergraduate %}
+    <div class="card person">
+      {% if m.photo %}<img class="avatar" src="{{ m.photo }}" alt="{{ m.name }}">{% else %}<div class="avatar">{{ m.name | slice: 0 }}</div>{% endif %}
+      <h3>{{ m.name }}</h3>{% if m.role %}<p>{{ m.role }}</p>{% endif %}
+    </div>
+{% endfor %}
+</div>
+{% endif %}
+
+{% if site.data.people.researchers and site.data.people.researchers.size > 0 %}
+<h2>Researchers</h2>
+<div class="grid grid-4">
+{% for m in site.data.people.researchers %}
+    <div class="card person">
+      {% if m.photo %}<img class="avatar" src="{{ m.photo }}" alt="{{ m.name }}">{% else %}<div class="avatar">{{ m.name | slice: 0 }}</div>{% endif %}
+      <h3>{{ m.name }}</h3>{% if m.role %}<p>{{ m.role }}</p>{% endif %}
+    </div>
+{% endfor %}
+</div>
+{% endif %}
+
+<h2>Former members</h2>
+<ul>
+{% for m in site.data.people.alumni %}<li><strong>{{ m.name }}</strong> — {{ m.role }}</li>{% endfor %}
+</ul>

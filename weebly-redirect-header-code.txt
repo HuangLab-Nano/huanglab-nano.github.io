@@ -1,0 +1,5 @@
+Paste into Weebly: Settings > SEO > Header Code, then Save and Publish.
+Only add this AFTER https://huanglab-nano.github.io/ is live.
+
+<meta http-equiv="refresh" content="0; url=https://huanglab-nano.github.io/">
+<link rel="canonical" href="https://huanglab-nano.github.io/">

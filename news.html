@@ -1,0 +1,11 @@
+---
+layout: page
+title: News
+eyebrow: Lab news
+permalink: /news/
+---
+<ul class="news-list" style="margin-top:16px">
+{% for n in site.data.news %}
+  <li class="news-item{% if n.image %} has-img{% endif %}"><span class="news-date">{{ n.date }}</span><span>{{ n.text }} {% if n.venue != "" %}{% if n.link != "" %}<a href="{{ n.link }}"><em>{{ n.venue }}</em></a>{% else %}<em>{{ n.venue }}</em>{% endif %}.{% endif %}{% if n.coverage %}<span class="news-cov">In the news: {% for c in n.coverage %}<a href="{{ c.url }}">{{ c.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</span>{% endif %}</span>{% if n.image %}<img class="news-img" src="{% if n.image contains '://' %}{{ n.image }}{% else %}{{ n.image | relative_url }}{% endif %}" alt="" loading="lazy">{% endif %}</li>
+{% endfor %}
+</ul>

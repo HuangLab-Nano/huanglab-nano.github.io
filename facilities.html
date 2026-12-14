@@ -1,0 +1,15 @@
+---
+layout: page
+title: Facilities
+eyebrow: Lab infrastructure
+lede: "Our lab at 184 College Street is equipped for controlled nanocrystal synthesis, post-treatment and optical characterization."
+permalink: /facilities/
+---
+{% for g in site.data.facilities %}
+<h2>{{ g.group }}</h2>
+<div class="grid grid-3">
+  {% for it in g.items %}<div class="card facility">{% if it.image %}<img class="facility-img" src="{% if it.image contains '://' %}{{ it.image }}{% else %}{{ it.image | relative_url }}{% endif %}" alt="{{ it.name }}" loading="lazy">{% endif %}<h3>{{ it.name }}</h3><p>{{ it.desc }}</p></div>{% endfor %}
+</div>
+{% endfor %}
+
+<div class="callout" style="margin-top:32px"><strong>More to come.</strong> The lab is growing, and new synthesis and characterization instruments will be added here as they arrive.</div>

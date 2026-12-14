@@ -1,0 +1,12 @@
+- group: "Nanomaterials synthesis"
+  items:
+    - { name: "Colloidal synthesis stations", image: "/assets/img/colloidal-synthesis.jpg", desc: "Precise PID temperature control, inert-atmosphere control and automatic precursor injection for monodisperse nanocrystals." }
+    - { name: "High-temperature solid-state synthesis", image: "/assets/img/tube-furnace.jpg", desc: "Tube furnace (Across International) with atmosphere control." }
+    - { name: "Hydrothermal synthesis", image: "/assets/img/oven.jpg", desc: "Forced-air oven (Across International) with precise temperature control." }
+    - { name: "Microwave-assisted and automated synthesis", image: "/assets/img/discover-2-microwave.jpg", desc: "Rapid microwave synthesis and self-driving-lab workflows for automated nanocrystal synthesis, with the Acceleration Consortium." }
+- group: "Post-treatment"
+  items:
+    - { name: "Vacuum oven", image: "/assets/img/vacuum-oven.jpg", desc: "Across International vacuum oven for drying and thermal post-treatment." }
+- group: "Optical characterization"
+  items:
+    - { name: "FluoroMax Plus spectrofluorometer", image: "/assets/img/fluoromax-plus.jpg", desc: "High-performance steady-state photoluminescence spectroscopy." }

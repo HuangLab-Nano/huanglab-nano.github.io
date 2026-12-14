@@ -1,0 +1,72 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+    <p class="eyebrow">NanoBioPhotonics Lab · University of Toronto</p>
+    <h1>Unconventional luminescence nanomaterials for biomedical applications</h1>
+    <p class="lede">We engineer lanthanide-doped and persistent-luminescence nanocrystals that turn deep-penetrating near-infrared light into useful signals and actions inside the body — for wireless optogenetic immunotherapy, background-free bioimaging and sensing, and AI-accelerated discovery of new nanomaterials.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Our research</a>
+      <a class="btn btn-ghost" href="{{ '/publications/' | relative_url }}">Publications</a>
+      <a class="btn btn-ghost" href="{{ '/contact/' | relative_url }}">Join us</a>
+    </div>
+    </div>
+    <figure class="hero-fig"><img src="{{ '/assets/img/lab-overview.jpg' | relative_url }}" alt="Research overview: NIR light, upconversion, persistent luminescence and nanobiophotonics"></figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>Research highlights</h2><a href="{{ '/publications/' | relative_url }}">All publications →</a></div>
+    <div class="carousel" id="highlights" aria-roledescription="carousel" aria-label="Research highlights">
+      <div class="carousel-track">
+        {% for h in site.data.highlights %}
+        <article class="slide{% if forloop.first %} active{% endif %}" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ forloop.length }}">
+          <div class="slide-img"><img src="{{ h.image | relative_url }}" alt="{{ h.title }}"{% unless forloop.first %} loading="lazy"{% endunless %}></div>
+          <div class="slide-text">
+            <p class="slide-venue"><em>{{ h.venue }}</em> {{ h.year }}</p>
+            <h3>{{ h.title }}</h3>
+            <p>{{ h.text }}</p>
+            <a class="btn btn-primary" href="{{ h.link }}">Read the paper</a>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      <button class="carousel-btn prev" type="button" aria-label="Previous highlight">&#8249;</button>
+      <button class="carousel-btn next" type="button" aria-label="Next highlight">&#8250;</button>
+      <div class="carousel-dots">{% for h in site.data.highlights %}<button type="button" aria-label="Show highlight {{ forloop.index }}"{% if forloop.first %} class="active"{% endif %}></button>{% endfor %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Latest news</h2><a href="{{ '/news/' | relative_url }}">All news →</a></div>
+    <ul class="news-list">
+      {% for n in site.data.news limit:4 %}
+      <li class="news-item{% if n.image %} has-img{% endif %}"><span class="news-date">{{ n.date }}</span><span>{{ n.text }} {% if n.venue != "" %}{% if n.link != "" %}<a href="{{ n.link }}"><em>{{ n.venue }}</em></a>{% else %}<em>{{ n.venue }}</em>{% endif %}.{% endif %}{% if n.coverage %}<span class="news-cov">In the news: {% for c in n.coverage %}<a href="{{ c.url }}">{{ c.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</span>{% endif %}</span>{% if n.image %}<img class="news-img" src="{% if n.image contains '://' %}{{ n.image }}{% else %}{{ n.image | relative_url }}{% endif %}" alt="" loading="lazy">{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>Selected publications</h2><a href="{{ '/publications/' | relative_url }}">Full list →</a></div>
+    {% assign sel = site.data.publications | where: "selected", true %}
+    {% for p in sel limit:6 %}
+    <div class="pub"><span class="pub-num">{{ p.year }}</span><div><div class="pub-title">{% if p.link != "" %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div><div class="pub-venue"><em>{{ p.venue }}</em> {{ p.details }}</div></div></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2 style="margin-top:0">Supported by</h2>
+    <img class="sponsors-img" src="{{ '/assets/img/sponsors.jpg' | relative_url }}" alt="Supported by NSERC, the Ontario Research Fund, the University of Toronto, the Faculty of Applied Science & Engineering, Materials Science & Engineering, the Acceleration Consortium, Cell & Systems Biology, the Cancer Research Society and the Canadian Cancer Society" loading="lazy">
+  </div>
+</section>
+
+<script src="{{ '/assets/js/carousel.js' | relative_url }}" defer></script>

@@ -1,0 +1,45 @@
+# Newest first. date: free text shown as-is. image (optional): picture shown beside the item. coverage (optional): list of {name, url} for outside news reports. Edit or add entries at the top.
+- date: Sep 2026
+  text: Our dye-sensitized upconversion nanoparticles built on LiLuF4 break the sensitization–passivation trade-off — about 150× brighter than non-dye-sensitized UCNPs. Published in
+  venue: J. Am. Chem. Soc.
+  link: https://doi.org/10.1021/jacs.6c07018
+  coverage:
+  - name: U of T Engineering News
+    url: https://news.engineering.utoronto.ca/new-light-emitting-nanoparticles-can-detect-subtle-chemical-differences-to-enhance-pharmaceutical-manufacturing-pollution-prevention-and-more/
+  - name: EurekAlert!
+    url: https://www.eurekalert.org/news-releases/1143923
+  - name: ScienceDaily
+    url: https://www.sciencedaily.com/releases/2026/09/260919031030.htm
+- date: Aug 2026
+  text: Congratulations to Raymond Li on winning First Prize at the CSChE U of T Summer Research Symposium and on being selected to give an oral presentation representing the University of Toronto at the 2027 CSChE national conference.
+  venue: ''
+  link: ''
+- date: Aug 2026
+  text: Congratulations to Bethany Tam on receiving the Best Poster Award (Environment & Material) at U of T's Undergraduate Engineering Research Day (UnERD).
+  venue: ''
+  link: ''
+- date: '2026'
+  text: Congratulations to Pauline Shen on receiving an Ontario Graduate Scholarship, to Guanqi Huang on the Mary H. Beatty Fellowship, and to Guanqi Huang and Yixuan Chen on the Edwin Edward Hart Graduate Award.
+  venue: ''
+  link: ''
+- date: Apr 2026
+  text: "Congratulations to Bethany Tam on receiving an NSERC Undergraduate Student Research Award, to Raymond Li on the FASE Dean's Undergraduate Student Summer Research Pivot Fellowship, and to Valentina Gheorghe on a First-Year Summer Research Fellowship."
+  venue: ''
+  link: ''
+- date: '2026'
+  text: Congratulations to Edmond, Guanqi, Jiaze, Siyue and Joanna on our modular self-driving lab for automated synthesis of perovskite nanocrystals, published in
+  venue: Nano Letters
+  link: https://doi.org/10.1021/acs.nanolett.5c05581
+- date: Aug 2024
+  text: Congratulations to Joanna Xu on receiving the Best Poster Award (Environment & Material) at U of T's Undergraduate Engineering Research Day (UnERD).
+  venue: ''
+  link: ''
+- date: Jan 2023
+  text: Prof. Kai Huang joins the Department of Materials Science & Engineering at the University of Toronto and launches the NanoBioPhotonics Lab.
+  venue: ''
+  link: ''
+  coverage:
+  - name: U of T Engineering News
+    url: https://news.engineering.utoronto.ca/professor-kai-huang-joins-the-department-of-materials-science-engineering/
+  - name: U of T MSE News
+    url: https://mse.utoronto.ca/news/meet-professor-kai-huang-the-newest-member-of-u-of-t-engineerings-department-of-materials-science-engineering-mse/

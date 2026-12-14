@@ -1,0 +1,497 @@
+# Published papers only, newest first (from the CV). Fields: year, authors, title, venue, details, link, corresponding, selected.
+- year: 2026
+  authors: "<u>V. Gheorghe</u> <span class=\"ug\">(UG)</span>#, <u>S. Golla</u> <span class=\"ug\">(UG)</span>#, <u>Y.W.B. Tam</u> <span class=\"ug\">(UG)</span>, <u>R. Li</u> <span class=\"ug\">(UG)</span> & K. Huang*"
+  title: "Mechanoluminescent Nanomaterials for Biomedical Applications"
+  venue: "Cambridge Materials: Health"
+  details: "2026, 1, e6"
+  link: "https://doi.org/10.1017/S297817012600004X"
+  corresponding: true
+  selected: false
+- year: 2026
+  authors: "<u>J. Wu</u>, J. Fung-A-Fat, <u>W. Ben</u> <span class=\"ug\">(UG)</span>, L. Song, S. Yu, W. Xu, N. Hildebrandt, K. Huang* & G. Han*"
+  title: "Breaking the Sensitization–Passivation Trade-Off in Dye-Sensitized Upconversion Nanoparticles through LiLuF₄-Enabled Directional Energy Transfer"
+  venue: "Journal of the American Chemical Society"
+  details: "2026, 148, 37789–37798"
+  link: "https://doi.org/10.1021/jacs.6c07018"
+  corresponding: true
+  selected: true
+- year: 2026
+  authors: "<u>S. Wang</u> <span class=\"ug\">(UG)</span>, <u>Y. Chen</u> <span class=\"ug\">(UG)</span>, <u>J. Wu</u>, <u>Z. Zhu</u>, <u>R. Bao</u> <span class=\"ug\">(UG)</span>, <u>L. Wang</u> <span class=\"ug\">(UG)</span>, <u>H. Cai</u> <span class=\"ug\">(UG)</span> & K. Huang*"
+  title: "Facile Synthesis of Stable Yb3+-Doped Perovskite Nanocrystals in Mesoporous Silica for Near-Infrared Emission"
+  venue: "ACS Applied Materials & Interfaces"
+  details: "2026, 18, 37908–37917"
+  link: "https://doi.org/10.1021/acsami.6c05808"
+  corresponding: true
+  selected: false
+- year: 2026
+  authors: "<u>J. Banik</u>, <u>J. Wu</u>, <u>L. Wang</u> <span class=\"ug\">(UG)</span> & K. Huang*"
+  title: "Mesoporous silica-templated lanthanide-doped zinc gallogermanate nanophosphors with multicolour persistent luminescence for dual-mode anti-counterfeiting and data encryption"
+  venue: "Next Materials"
+  details: "2026, 12, 102148"
+  link: "https://doi.org/10.1016/j.nxmate.2026.102148"
+  corresponding: true
+  selected: false
+- year: 2026
+  authors: "N. Kwon, F.L. Buguis, T. Husby, S. Chun, D. Zhang, <u>J. Wu</u>, B. Rehl, B. Ling, U. Iqbal, M. Washington, A. Verner, K. Huang, J. Chen, J.B. Gilroy* & G. Zheng*"
+  title: "Engineering Nanoemulsions to Maximize NIR-II Fluorescence and Preserve Photothermal Performance of a Novel Boron Difluoride Formazanate Dye"
+  venue: "Angewandte Chemie International Edition"
+  details: "2026, 65, e4378015"
+  link: "https://doi.org/10.1002/anie.4378015"
+  corresponding: false
+  selected: false
+- year: 2026
+  authors: "<u>Y. Chen</u> <span class=\"ug\">(UG)</span>, <u>J. Wu</u>, <u>J. Banik</u>, <u>D. Gurov</u>, <u>Y. Wang</u> <span class=\"ug\">(UG)</span>, <u>R. Bao</u> <span class=\"ug\">(UG)</span>, <u>L. Wang</u> <span class=\"ug\">(UG)</span> & K. Huang*"
+  title: "Persistent Luminescence Nanoparticle-Based Biosensors"
+  venue: "Bioconjugate Chemistry"
+  details: "2026, 37, 605–616"
+  link: "https://doi.org/10.1021/acs.bioconjchem.5c00624"
+  corresponding: true
+  selected: false
+- year: 2026
+  authors: "C. Kulcsar*, <u>J. Wu</u>, K. Huang & A. Vitkin"
+  title: "Depolarization and speckle analysis in turbid materials composed of disk-like and spherical Mie scatterers"
+  venue: "Optics Express"
+  details: "2026, 34, 11685"
+  link: "https://doi.org/10.1364/oe.586753"
+  corresponding: false
+  selected: false
+- year: 2026
+  authors: "<u>Y. Chen</u> <span class=\"ug\">(UG)</span>, M. Rajabi-Kochi, <u>G. Huang</u>, <u>J. Wu</u>, <u>S. Wang</u> <span class=\"ug\">(UG)</span>, <u>J. Xu</u> <span class=\"ug\">(UG)</span>, S. M. Moosavi & K. Huang*"
+  title: "A Modular Self-Driving Laboratory for Automated Synthesis of CsPb(Cl/Br/I)3 Perovskite Nanocrystals"
+  venue: "Nano Letters"
+  details: "2026, 26, 517–525"
+  link: "https://doi.org/10.1021/acs.nanolett.5c05581"
+  corresponding: true
+  selected: true
+- year: 2026
+  authors: "K. Huang*, J. Fung-A-Fat, <u>J. Wu</u>, S. Yu, D. Fung-A-Fat, K. Deng, G. Zuercher, D. Sankar, I. Saroha, W. Xu* & G. Han*"
+  title: "Lanthanide-Based Quantum Optical Materials"
+  venue: "Advanced Functional Materials"
+  details: "2026, 36, e24562 (invited review)"
+  link: "https://doi.org/10.1002/adfm.202524562"
+  corresponding: true
+  selected: true
+- year: 2025
+  authors: "<u>J. Wu</u>, <u>H. Cai</u> <span class=\"ug\">(UG)</span>, <u>P. Shen</u>, <u>J. Xu</u> <span class=\"ug\">(UG)</span>, <u>Y. Chen</u> <span class=\"ug\">(UG)</span>, <u>J. Banik</u>, N. Matsuura* & K. Huang*"
+  title: "Generative Synthesis of Highly Stable Perovskite Nanocrystals via Mesoporous Silica for Full Spectrum White LED"
+  venue: "Small"
+  details: "2025, 21, 2507240"
+  link: "https://doi.org/10.1002/smll.202507240"
+  corresponding: true
+  selected: false
+- year: 2025
+  authors: "<u>P. Shen</u>, <u>J. Wu</u>, G. Pu, K. Huang* & Q. Lin*"
+  title: "Altered locomotion and anxiety after exposure to SiO2 nanoparticles in larval zebrafish"
+  venue: "Scientific Reports"
+  details: "2025, 15, 18229"
+  link: "https://doi.org/10.1038/s41598-025-02599-3"
+  corresponding: true
+  selected: false
+- year: 2025
+  authors: "Y. Ma*, Y. Chen, S. Wang, Z. Chen, Y. Zhang, L. Huang, X. Zhang, F. Yin, Y. Wang, M. Yang, Z. Li, K. Huang, X. Fang, Z. Li, M. Wang, W. Liu, J. Li, L. Li, H. Zhao, M. Wei, Y. Shi, R. Liu, M. Zhang, J. Chen, J. Shen, J. Meng, Y. Yang, F. Zhang*, X. Gong*, G. Han* & Tian Xue*"
+  title: "Near-infrared spatiotemporal color vision in humans enabled by upconversion contact lenses"
+  venue: "Cell"
+  details: "2025, 188, 3375–3388.e18"
+  link: "https://doi.org/10.1016/j.cell.2025.04.019"
+  corresponding: false
+  selected: false
+- year: 2024
+  authors: "L. Zeng, L. Huang, Z. Huang, T. Mani, K. Huang, C. Duan* & G. Han*"
+  title: "Long wavelength near-infrared and red light-driven consecutive photo-induced electron transfer for highly effective photoredox catalysis"
+  venue: "Nature Communications"
+  details: "2024, 15, 7270"
+  link: "https://doi.org/10.1038/s41467-024-50795-y"
+  corresponding: false
+  selected: false
+- year: 2024
+  authors: "H. Zhang*, B. Tang, B. Zhang, K. Huang, S. Li, Y. Zhang, H. Zhang, L. Bai, Y. Wu, Y. Cheng, Y. Yang* & G. Han*"
+  title: "X-ray-activated polymerization expanding the frontiers of deep-tissue hydrogel formation"
+  venue: "Nature Communications"
+  details: "2024, 15, 3247"
+  link: "https://doi.org/10.1038/s41467-024-47559-z"
+  corresponding: false
+  selected: false
+- year: 2023
+  authors: "K. Huang, L. Liu, Y. Huang, Y. Wang*, Y. Zhou* & G. Han*"
+  title: "Remote control of cellular immunotherapy"
+  venue: "Nature Reviews Bioengineering"
+  details: "2023, 1, 440–455 (invited review)"
+  link: "https://doi.org/10.1038/s44222-023-00042-8"
+  corresponding: false
+  selected: true
+- year: 2023
+  authors: "X. Jiang, X. Gao*, L. Li, P. Zhou, S. Wang, T. Liu, J. Zhou, H. Zhang, K. Huang, Y. Li, M. Wang, Z. Jin, E. Xie, W. Liu* & G. Han*"
+  title: "Enhancement of light and X-ray charging in persistent luminescence nanoparticle scintillators Zn2SiO4:Mn2+,Yb3+,Li+"
+  venue: "ACS Applied Materials & Interfaces"
+  details: "2023, 15, 21228–21238"
+  link: "https://doi.org/10.1021/acsami.3c00664"
+  corresponding: false
+  selected: false
+- year: 2023
+  authors: "L. Zeng, L. Jiang, J. Li, L. Huang*, Y. Chen, N. Yu, L. Wang, K. Huang, J. Peng & G. Han*"
+  title: "Metal-free far-red light-driven photolysis via triplet fusion to enhance checkpoint blockade immunotherapy"
+  venue: "Angewandte Chemie International Edition"
+  details: "2023, 62, e202218341"
+  link: "https://doi.org/10.1002/anie.202218341"
+  corresponding: false
+  selected: false
+- year: 2023
+  authors: "L. Fu, C. Qi, T. Sun, K. Huang, J. Lin & P. Huang*"
+  title: "Glucose oxidase‐instructed biomineralization of calcium‐based biomaterials for biomedical applications"
+  venue: "Exploration"
+  details: "2023, 3, 20210110"
+  link: "https://doi.org/10.1002/exp.20210110"
+  corresponding: false
+  selected: false
+- year: 2022
+  authors: "K. Huang, K.K. Green*, L. Huang, H. Hallen, G. Han* & S.F. Lim*"
+  title: "Room temperature upconverted superfluorescence"
+  venue: "Nature Photonics"
+  details: "2022, 16, 737–742"
+  link: "https://doi.org/10.1038/s41566-022-01060-5"
+  corresponding: false
+  selected: true
+- year: 2022
+  authors: "K. Huang, X. Liu, G. Han* & Y. Zhou*"
+  title: "Nano-optogenetic immunotherapy"
+  venue: "Clinical and Translational Medicine"
+  details: "2022, 12, e1020 (invited review)"
+  link: "https://doi.org/10.1002/ctm2.1020"
+  corresponding: false
+  selected: false
+- year: 2022
+  authors: "J. Peng, K. Liu, L. Cao, D. Duan, G. Song, S. Liu, L. Wang, J. Li, X. Zhang, K. Huang, Y. Zhao*, Y. Niu* & G. Han*"
+  title: "Adenoviral vector for enhanced prostate cancer specific transferrin conjugated drug targeted therapy"
+  venue: "Nano Letters"
+  details: "2022, 22, 4168–4175"
+  link: "https://doi.org/10.1021/acs.nanolett.2c00931"
+  corresponding: false
+  selected: false
+- year: 2022
+  authors: "J. Zhou, K. Huang, S. Lin, N. Zhang, X. Wang, Y. Li, Z. Li* & G. Han*"
+  title: "Dye sensitization offers a brighter afterglow nanoparticle future for in vivo recharged luminescent imaging"
+  venue: "Chemistry–A European Journal"
+  details: "2022, 28, e202104366"
+  link: "https://doi.org/10.1002/chem.202104366"
+  corresponding: false
+  selected: false
+- year: 2022
+  authors: "K. Huang, N. Le, J.S. Wang, L. Huang, L. Zeng, W.C. Xu, Z. Li*, Y. Li* & G. Han*"
+  title: "Designing next generation of persistent luminescence: recent advances in uniform persistent luminescence nanoparticles"
+  venue: "Advanced Materials"
+  details: "2022, 34, 2107962 (invited review)"
+  link: "https://doi.org/10.1002/adma.202107962"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "N.T. Nguyen#, K. Huang#, H. Zeng, J. Jing, R. Wang, S. Fang, J. Chen, X. Liu, Z. Huang, M.J. You, A. Rao, Y. Huang*, G. Han* & Y. Zhou*"
+  title: "Nano-optogenetic engineering of CAR T-cells for precision immunotherapy with enhanced safety"
+  venue: "Nature Nanotechnology"
+  details: "2021, 16, 1424–1434"
+  link: "https://doi.org/10.1038/s41565-021-00982-5"
+  corresponding: false
+  selected: true
+- year: 2021
+  authors: "K. Huang, Z. Li*, Y. Li*, N. Yu, X. Gao, L. Huang, S.F. Lim & G. Han*"
+  title: "Three-dimensional colloidal controlled growth of core–shell heterostructured persistent luminescence nanocrystals"
+  venue: "Nano Letters"
+  details: "2021, 21, 4903–4910"
+  link: "https://doi.org/10.1021/acs.nanolett.0c04940"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "L. He#, P. Tan#, L. Zhu#, K. Huang#, N.T. Nguyen, R. Wang, L. Guo, L. Li, Y. Yang, Z. Huang, Y. Huang*, G. Han*, J. Wang* & Y. Zhou*"
+  title: "Circularly permuted LOV2 as a modular photoswitch for optogenetic engineering"
+  venue: "Nature Chemical Biology"
+  details: "2021, 17, 915–923"
+  link: "https://doi.org/10.1038/s41589-021-00792-9"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "L. He#, Z. Huang#, K. Huang#, R. Chen, N.T. Nguyen, R. Wang, X. Cai, Z. Huang, S. Siwko, J. Walker, G. Han*, Y. Zhou* & J. Jing*"
+  title: "Optogenetic control of non-apoptotic cell death"
+  venue: "Advanced Science"
+  details: "2021, 8, 2100424"
+  link: "https://doi.org/10.1002/advs.202100424"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "K. Huang, X. Dou, Y. Zhang, X. Gao, J. Lin, J. Qu, Y. Li*, P. Huang* & G. Han*"
+  title: "Enhancing light and X-ray charging in persistent luminescence nanocrystals for orthogonal afterglow anti-counterfeiting"
+  venue: "Advanced Functional Materials"
+  details: "2021, 31, 2009920"
+  link: "https://doi.org/10.1002/adfm.202009920"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "Z. Li#, Y. Zhao#, K. Huang#, L. Huang, Y. Zhang, H. Yang & G. Han*"
+  title: "Enhancing rechargeable persistent luminescence via organic dye sensitization"
+  venue: "Angewandte Chemie International Edition"
+  details: "2021, 60, 15886–15890"
+  link: "https://doi.org/10.1002/anie.202101492"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "X. Chen, Y. Li*, K. Huang, L. Huang, X. Tian, H. Dong, R. Kang, Y. Hu, J. Nie, J. Qiu* & G. Han*"
+  title: "Trap energy upconversion‐like near‐infrared to near‐infrared light rejuvenateable persistent luminescence"
+  venue: "Advanced Materials"
+  details: "2021, 33, 2008722"
+  link: "https://doi.org/10.1002/adma.202008722"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "L. Zeng, L. Huang, Z. Wang, J. Wei, K. Huang, W. Lin, C. Duan* & G. Han*"
+  title: "Self-assembled metal-organic framework stabilized organic cocrystals for biological phototherapy"
+  venue: "Angewandte Chemie International Edition"
+  details: "2021, 60, 23569–23573"
+  link: "https://doi.org/10.1002/anie.202108076"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "L. Huang, T. Le, K. Huang & G. Han*"
+  title: "Enzymatic enhancing of triplet–triplet annihilation upconversion by breaking oxygen quenching for background-free biological sensing"
+  venue: "Nature Communications"
+  details: "2021, 12, 1898"
+  link: "https://doi.org/10.1038/s41467-021-22282-1"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "L. Huang, L. Zeng, Y. Chen, N. Yu, L. Wang, K. Huang, Y. Zhao & G. Han*"
+  title: "Long wavelength single photon like driven photolysis via triplet-triplet annihilation"
+  venue: "Nature Communications"
+  details: "2021, 12, 122"
+  link: "https://doi.org/10.1038/s41467-020-20326-6"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "Y. Zhou, Y. Zhang, W. Lin, S. Kesseli, L. Huang, Y. Zhao, X. Yao, K. Huang & G. Han*"
+  title: "Wavelength‐Selective Light‐Controlled Stepwise Photolysis from Single Gold Nanoparticles"
+  venue: "Advanced Healthcare Materials"
+  details: "2021, 10, 2000321"
+  link: "https://doi.org/10.1002/adhm.202000321"
+  corresponding: false
+  selected: false
+- year: 2021
+  authors: "S. Jiang, K. Huang, J. Qu, J. Lin* & P. Huang*"
+  title: "Cancer nanotheranostics in the second near‐infrared window"
+  venue: "View"
+  details: "2021, 2, 20200075"
+  link: "https://doi.org/10.1002/viw.20200075"
+  corresponding: false
+  selected: false
+- year: 2020
+  authors: "Z. Li*, N. Yu, J. Zhou, Y. Li, Y. Zhang, L. Huang, K. Huang, Y. Zhao, S. Kelmar, J. Yang & G. Han*"
+  title: "Coloring afterglow nanoparticles for high-contrast time-gating-free multiplex luminescence imaging"
+  venue: "Advanced Materials"
+  details: "2020, 32, 2003881"
+  link: "https://doi.org/10.1002/adma.202003881"
+  corresponding: false
+  selected: false
+- year: 2019
+  authors: "K. Huang, Y. Zhang, J. Lin* & P. Huang*"
+  title: "Nanomaterials for photoacoustic imaging in the second near-infrared window"
+  venue: "Biomaterials science"
+  details: "2019, 7, 472–479"
+  link: "https://doi.org/10.1039/c8bm00642c"
+  corresponding: false
+  selected: false
+- year: 2019
+  authors: "L. Huang, E. Kakadiaris, T. Vaneckova, K. Huang, M. Vaculovicova & G. Han*"
+  title: "Designing next generation of photon upconversion: recent advances in organic triplet-triplet annihilation upconversion nanoparticles"
+  venue: "Biomaterials"
+  details: "2019, 201, 77–86"
+  link: "https://doi.org/10.1016/j.biomaterials.2019.02.008"
+  corresponding: false
+  selected: false
+- year: 2019
+  authors: "J. Xie*, L. Mei, K. Huang, Y. Sun, A. Iris, B. Ma, Y. Qiu, J. Li & G. Han*"
+  title: "A photo-inducible protein–inorganic nanoparticle assembly for active targeted tumour theranostics"
+  venue: "Nanoscale"
+  details: "2019, 11, 6136–6144"
+  link: "https://doi.org/10.1039/c9nr01120j"
+  corresponding: false
+  selected: false
+- year: 2018
+  authors: "K. Huang, Z. Li, J. Lin*, G. Han* & P. Huang*"
+  title: "Two-dimensional transition metal carbides and nitrides (MXenes) for biomedical applications"
+  venue: "Chemical Society Reviews"
+  details: "2018, 47, 5109–5124 (invited review)"
+  link: "https://doi.org/10.1039/c7cs00838d"
+  corresponding: false
+  selected: false
+- year: 2018
+  authors: "K. Huang#, H. Liu#, M. Kraft, S. Shikha, X. Zheng, H. Ågren, C. Würth, U. Resch-Genger & Y. Zhang*"
+  title: "A protected excitation-energy reservoir for efficient upconversion luminescence"
+  venue: "Nanoscale"
+  details: "2018, 10, 250–259"
+  link: "https://doi.org/10.1039/c7nr06900f"
+  corresponding: false
+  selected: false
+- year: 2018
+  authors: "Y. Hou, Z. Zhou, K. Huang, H. Yang* & G. Han*"
+  title: "Long wavelength light activated prodrug conjugates for biomedical applications"
+  venue: "ChemPhotoChem"
+  details: "2018, 2, 1005–1011"
+  link: "https://doi.org/10.1002/cptc.201800239"
+  corresponding: false
+  selected: false
+- year: 2018
+  authors: "K. Green, K. Huang, H. Pan, G. Han & S.F. Lim*"
+  title: "Optical temperature sensing with infrared excited upconversion nanoparticles"
+  venue: "Frontiers in Chemistry"
+  details: "2018, 6, 416"
+  link: "https://doi.org/10.3389/fchem.2018.00416"
+  corresponding: false
+  selected: false
+- year: 2018
+  authors: "H. Zhao, P. Zhou, K. Huang, G. Deng, Z. Zhou*, J. Wang, M. Wang, Y. Zhang*, H. Yang & S. Yang*"
+  title: "Amplifying apoptosis homing nanoplatform for tumor theranostics"
+  venue: "Advanced Healthcare Materials"
+  details: "2018, 7, 1800296"
+  link: "https://doi.org/10.1002/adhm.201800296"
+  corresponding: false
+  selected: false
+- year: 2018
+  authors: "Z.Z. Yin*, S.W. Cheng, L.B. Xu, H.Y. Liu, K. Huang, L. Li*, Y.Y. Zhai, Y.B. Zeng, H.Q. Liu, Y. Shao*, Z.L. Zhang & Y.X. Lu"
+  title: "Highly sensitive and selective sensor for sunset yellow based on molecularly imprinted polydopamine-coated multi-walled carbon nanotubes"
+  venue: "Biosensors and Bioelectronics"
+  details: "2018, 100, 565–570"
+  link: "https://doi.org/10.1016/j.bios.2017.10.010"
+  corresponding: false
+  selected: false
+- year: 2018
+  authors: "H. Liu, K. Huang, R.R. Valiev, Q. Zhan, Y. Zhang & H. Agren*"
+  title: "Photon upconversion kinetic nanosystems and their optical response"
+  venue: "Laser & Photonics Reviews"
+  details: "2018, 12, 1700144"
+  link: "https://doi.org/10.1002/lpor.201700144"
+  corresponding: false
+  selected: false
+- year: 2017
+  authors: "H. Ling, Y. Zhao, H. Zhang, K. Huang, J. Yang & G. Han*"
+  title: "Expanding anti-stokes shifting in triplet-triplet annihilation upconversion for in vivo anticancer prodrug activation"
+  venue: "Angewandte Chemie International Edition"
+  details: "2017, 56, 14400–14404"
+  link: "https://doi.org/10.1002/anie.201704430"
+  corresponding: false
+  selected: false
+- year: 2017
+  authors: "Y. Zhao, J. Peng, J. Li, L. Huang, J. Yang, K. Huang, H. Li, N. Jiang, S. Zheng, X. Zhang*, Y. Niu* & G. Han*"
+  title: "Tumor-targeted and clearable human protein-based MRI nanoprobes"
+  venue: "Nano Letters"
+  details: "2017, 17, 4096–4100"
+  link: "https://doi.org/10.1021/acs.nanolett.7b00828"
+  corresponding: false
+  selected: false
+- year: 2017
+  authors: "Y. Zhang, H. Yang, Z. Zhou, K. Huang, S. Yang* & G. Han*"
+  title: "Recent advances on magnetic relaxation switching assay-based nanosensors"
+  venue: "Bioconjugate Chemistry"
+  details: "2017, 28, 869–879"
+  link: "https://doi.org/10.1021/acs.bioconjchem.7b00059"
+  corresponding: false
+  selected: false
+- year: 2017
+  authors: "H. Liu, M.K. Gnanasammandhan, K. Huang, Z. Wang, X. Zheng, H. Ågren & Y. Zhang*"
+  title: "Phase angle encoded upconversion luminescent nanocrystals for multiplexing applications"
+  venue: "Nanoscale"
+  details: "2017, 9, 1676–1686"
+  link: "https://doi.org/10.1039/c6nr09349c"
+  corresponding: false
+  selected: false
+- year: 2016
+  authors: "K. Huang, N.M. Idris & Y. Zhang*"
+  title: "Engineering of lanthanide-doped upconversion nanoparticles for optical encoding"
+  venue: "Small"
+  details: "2016, 12, 836–852"
+  link: "https://doi.org/10.1002/smll.201502722"
+  corresponding: false
+  selected: false
+- year: 2016
+  authors: "K. Huang, Q. Dou* & X.J. Loh*"
+  title: "Nanomaterial-mediated optogenetics: opportunities and challenges"
+  venue: "RSC Advances"
+  details: "2016, 6, 60896–60906"
+  link: "https://doi.org/10.1039/c6ra11289g"
+  corresponding: false
+  selected: false
+- year: 2016
+  authors: "M.K. Gnanasammandhan, N.M. Idris, A. Bansal, K. Huang & Y. Zhang*"
+  title: "Near-IR photoactivation using mesoporous silica–coated NaYF4:Yb,Er/Tm upconversion nanoparticles"
+  venue: "Nature Protocols"
+  details: "2016, 11, 688–713"
+  link: "https://doi.org/10.1038/nprot.2016.035"
+  corresponding: false
+  selected: false
+- year: 2016
+  authors: "K. Sangeetha, M.K. Gnanasammandhan, C. Xie, K. Huang, M.Y. Cui & J.M. Chan*"
+  title: "Monocyte cell membrane-derived nanoghosts for targeted cancer therapy"
+  venue: "Nanoscale"
+  details: "2016, 8, 6981–6985"
+  link: "https://doi.org/10.1039/c5nr07588b"
+  corresponding: false
+  selected: false
+- year: 2016
+  authors: "S.S. Lucky, N.M. Idris, K. Huang, J. Kim, Z. Li, P.S. Tong, R. Xu, K.C. Soo & Y. Zhang*"
+  title: "In vivo biocompatibility, biodistribution and therapeutic efficiency of titania coated upconversion nanoparticles for photodynamic therapy of solid oral cancers"
+  venue: "Theranostics"
+  details: "2016, 6, 1844–1865"
+  link: "https://doi.org/10.7150/thno.15088"
+  corresponding: false
+  selected: false
+- year: 2015
+  authors: "K. Huang, M.K. Gnanasammandhan & Y. Zhang*"
+  title: "Lutetium doping for making big core and core-shell upconversion nanoparticles"
+  venue: "Journal of Materials Chemistry C"
+  details: "2015, 3, 10267–10272"
+  link: "https://doi.org/10.1039/c5tc00817d"
+  corresponding: false
+  selected: false
+- year: 2015
+  authors: "S.S. Lucky, N.M. Idris, Z. Li, K. Huang, K.C. Soo & Y. Zhang*"
+  title: "Titania coated upconversion nanoparticles for near-infrared light triggered photodynamic therapy"
+  venue: "ACS Nano"
+  details: "2015, 9, 191–205"
+  link: "https://doi.org/10.1021/nn503450t"
+  corresponding: false
+  selected: false
+- year: 2014
+  authors: "M.K. Gnanasammandhan#, K. Huang# & Y. Zhang*"
+  title: "Tuning the energy migration and new insights into the mechanism of upconversion"
+  venue: "Nanoscale"
+  details: "2014, 6, 8439"
+  link: "https://doi.org/10.1039/c4nr01865f"
+  corresponding: false
+  selected: false
+- year: 2014
+  authors: "M.K. Gnanasammandhan, A. Bansal, K. Huang, R. Yao, B. Li* & Y. Zhang*"
+  title: "Near-infrared-light-based nano-platform boosts endosomal escape and controls gene knockdown in vivo"
+  venue: "ACS Nano"
+  details: "2014, 8, 4848–4858"
+  link: "https://doi.org/10.1021/nn500777n"
+  corresponding: false
+  selected: false
+- year: 2014
+  authors: "N.M. Idris, S.S. Lucky, Z. Li, K. Huang & Y. Zhang*"
+  title: "Photoactivation of core–shell titania coated upconversion nanoparticles and their effect on cell death"
+  venue: "Journal of Materials Chemistry B"
+  details: "2014, 2, 7017–7026"
+  link: "https://doi.org/10.1039/c4tb01169d"
+  corresponding: false
+  selected: false
+- year: 2014
+  authors: "M.K. Gnanasammandhan, N.M. Idris, K. Huang & Y. Zhang*"
+  title: "A paradigm shift in the excitation wavelength of upconversion nanoparticles"
+  venue: "Nanoscale"
+  details: "2014, 6, 8441–8443"
+  link: "https://doi.org/10.1039/c4nr02422b"
+  corresponding: false
+  selected: false
+- year: 2011
+  authors: "J.Y. Tang, W.J. Xie, K. Huang, L.Y. Hao, X. Xu* & R.J. Xie"
+  title: "A high stable blue BaSi3Al3O4N5: Eu2+ phosphor for white LEDs and display applications"
+  venue: "Electrochemical and Solid State Letters"
+  details: "2011, 14, J45"
+  link: "https://doi.org/10.1149/1.3590259"
+  corresponding: false
+  selected: false

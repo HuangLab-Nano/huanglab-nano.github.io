@@ -1,0 +1,44 @@
+# Research Highlights carousel on the home page, in display order.
+# image: file in assets/img. title: short headline. text: one-sentence summary. venue/year/link: the paper.
+- image: /assets/img/hl-jacs-2026.jpg
+  title: Brighter dye-sensitized upconversion nanoparticles
+  text: LiLuF₄-enabled directional energy transfer breaks the sensitization–passivation trade-off, making dye-sensitized UCNPs more than 150 times brighter.
+  venue: J. Am. Chem. Soc.
+  year: 2026
+  link: https://doi.org/10.1021/jacs.6c07018
+- image: /assets/img/hl-nanolett-2026.jpg
+  title: A modular self-driving lab for perovskite nanocrystals
+  text: Automated fluid delivery, reaction and in-line characterization synthesize and tune CsPb(Cl/Br/I)₃ nanocrystals in closed loop.
+  venue: Nano Letters
+  year: 2026
+  link: https://doi.org/10.1021/acs.nanolett.5c05581
+- image: /assets/img/hl-small-2025.jpg
+  title: Perovskite nanocrystals grown in mesoporous silica nanoreactors
+  text: A generative, templated synthesis gives highly stable, colour-tunable perovskite nanocrystals for full-spectrum white LEDs.
+  venue: Small
+  year: 2025
+  link: https://doi.org/10.1002/smll.202507240
+- image: /assets/img/hl-scirep-2025.jpg
+  title: Silica nanoparticles and behaviour in larval zebrafish
+  text: Waterborne exposure to SiO₂ nanoparticles alters locomotion and anxiety-like behaviour in larval zebrafish.
+  venue: Scientific Reports
+  year: 2025
+  link: https://doi.org/10.1038/s41598-025-02599-3
+- image: /assets/img/hl-natchembiol-2021.jpg
+  title: A modular photoswitch for optogenetic engineering
+  text: Circularly permuted LOV2 enables light-controllable CAR T cells that upconversion nanoparticles switch on with NIR light in vivo.
+  venue: Nature Chemical Biology
+  year: 2021
+  link: https://doi.org/10.1038/s41589-021-00792-9
+- image: /assets/img/hl-nanolett-2021.jpg
+  title: Core–shell persistent luminescence nanocrystals
+  text: Three-dimensional colloidal controlled growth gives core–shell PLNPs with strong afterglow under UV or X-ray excitation and tunable morphologies.
+  venue: Nano Letters
+  year: 2021
+  link: https://doi.org/10.1021/acs.nanolett.0c04940
+- image: /assets/img/hl-angew-2021.jpg
+  title: Rechargeable afterglow through dye sensitization
+  text: Organic dyes recharge persistent luminescence nanoparticles with visible light for long-term imaging and guided tumour surgery.
+  venue: Angew. Chem. Int. Ed.
+  year: 2021
+  link: https://doi.org/10.1002/anie.202101492

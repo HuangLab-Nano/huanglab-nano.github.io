@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='12' fill='%2300a3a3'/><circle cx='16' cy='16' r='5' fill='%237c3aed'/></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text"><strong>Huang Lab</strong><small>NanoBioPhotonics · U of T</small></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+      <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="site-nav">
+        {% for item in site.nav %}
+          {% assign active = false %}
+          {% if page.url == item.url %}{% assign active = true %}{% endif %}
+          <a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>Huang Lab · NanoBioPhotonics</strong><br>
+        {{ site.department }}<br>{{ site.university }}<br>{{ site.address }}
+      </div>
+      <div class="footer-links">
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <a href="mailto:{{ site.email2 }}">{{ site.email2 }}</a>
+        <a href="{{ site.scholar }}">Google Scholar</a>
+        <a href="{{ site.linkedin }}">LinkedIn</a>
+        <a href="{{ site.mse_profile }}">U of T MSE profile</a>
+      </div>
+    </div>
+    <div class="wrap copyright">© {{ 'now' | date: '%Y' }} Huang Lab, University of Toronto</div>
+  </footer>
+</body>
+</html>

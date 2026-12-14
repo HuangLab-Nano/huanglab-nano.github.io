@@ -1,0 +1,24 @@
+title: "Huang Lab · NanoBioPhotonics"
+lab_name: "NanoBioPhotonics Lab"
+pi: "Kai Huang"
+description: "Unconventional luminescence nanomaterials for biomedical applications — Huang Lab, Department of Materials Science & Engineering, University of Toronto."
+department: "Department of Materials Science & Engineering"
+university: "University of Toronto"
+email: "nanokai.huang@utoronto.ca"
+email2: "huangkai@u.nus.edu"
+linkedin: "https://www.linkedin.com/in/kai-huang-672947b5"
+address: "184 College Street, Toronto, ON M5S 3E4, Canada"
+scholar: "https://scholar.google.com/citations?user=9mn2XEEAAAAJ&hl=en"
+mse_profile: "https://mse.utoronto.ca/?p=25790"
+url: "https://huanglab-nano.github.io"
+baseurl: ""
+markdown: kramdown
+exclude: [README.md, EDITING.md, Gemfile, Gemfile.lock, vendor]
+nav:
+  - { title: Home, url: / }
+  - { title: Research, url: /research/ }
+  - { title: People, url: /people/ }
+  - { title: Publications, url: /publications/ }
+  - { title: News, url: /news/ }
+  - { title: Facilities, url: /facilities/ }
+  - { title: Contact, url: /contact/ }
