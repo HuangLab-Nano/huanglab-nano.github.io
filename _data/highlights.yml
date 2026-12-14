@@ -24,21 +24,15 @@
   venue: Scientific Reports
   year: 2025
   link: https://doi.org/10.1038/s41598-025-02599-3
-- image: /assets/img/hl-natchembiol-2021.jpg
-  title: A modular photoswitch for optogenetic engineering
-  text: Circularly permuted LOV2 enables light-controllable CAR T cells that upconversion nanoparticles switch on with NIR light in vivo.
-  venue: Nature Chemical Biology
+- image: /assets/img/superfluorescence.jpg
+  title: Room-temperature upconverted superfluorescence
+  text: Clustering Nd³⁺ ions in core–shell upconversion nanocrystals produces coherent, collective superfluorescence at room temperature.
+  venue: Nature Photonics
+  year: 2022
+  link: https://doi.org/10.1038/s41566-022-01060-5
+- image: /assets/img/licar-t.jpg
+  title: Nano-optogenetic engineering of CAR T cells
+  text: Light-switchable CAR T cells, activated by NIR light through upconversion nanoparticles, enable precision immunotherapy with enhanced safety.
+  venue: Nature Nanotechnology
   year: 2021
-  link: https://doi.org/10.1038/s41589-021-00792-9
-- image: /assets/img/hl-nanolett-2021.jpg
-  title: Core–shell persistent luminescence nanocrystals
-  text: Three-dimensional colloidal controlled growth gives core–shell PLNPs with strong afterglow under UV or X-ray excitation and tunable morphologies.
-  venue: Nano Letters
-  year: 2021
-  link: https://doi.org/10.1021/acs.nanolett.0c04940
-- image: /assets/img/hl-angew-2021.jpg
-  title: Rechargeable afterglow through dye sensitization
-  text: Organic dyes recharge persistent luminescence nanoparticles with visible light for long-term imaging and guided tumour surgery.
-  venue: Angew. Chem. Int. Ed.
-  year: 2021
-  link: https://doi.org/10.1002/anie.202101492
+  link: https://doi.org/10.1038/s41565-021-00982-5
