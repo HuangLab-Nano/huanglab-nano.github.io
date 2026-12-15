@@ -201,3 +201,10 @@ h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
 .fig-row img{display:block;width:100%;height:auto;border:0;border-radius:0;background:transparent}
 .fig-row figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
 @media (max-width:560px){.fig-row{flex-direction:column;gap:20px}.fig-row figure{flex:none!important;width:100%}}
+.fig-row.single{justify-content:center}
+.fig-row.single figure{flex:0 1 50%}
+@media (max-width:560px){.fig-row.single figure{flex:none;width:100%}}
+.key-papers{font-size:.9rem;color:var(--muted);margin-top:.6rem}
+.thrust-solo{margin:36px 0 16px;max-width:900px}
+.thrust-solo ul{padding-left:1.1rem;color:var(--ink-2)}
+.thrust-solo li{margin:.35rem 0}
