@@ -193,3 +193,4 @@ h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
 .research-intro ul{padding-left:1.1rem;color:var(--ink-2)}
 @media (max-width:860px){.research-intro{grid-template-columns:1fr}}
 .pi-service{margin:.2rem 0 1rem;padding-left:1.1rem;color:var(--ink-2)}
+.booking-callout{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:24px 0 8px}
