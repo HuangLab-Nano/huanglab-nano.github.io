@@ -208,3 +208,5 @@ h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
 .thrust-solo{margin:36px 0 16px;max-width:900px}
 .thrust-solo ul{padding-left:1.1rem;color:var(--ink-2)}
 .thrust-solo li{margin:.35rem 0}
+
+.hero h1 + .hero-sub{font-size:clamp(1.15rem,2vw,1.4rem);font-weight:500;color:#e2e8f0;max-width:800px;margin:-.4rem 0 1rem;line-height:1.4}
