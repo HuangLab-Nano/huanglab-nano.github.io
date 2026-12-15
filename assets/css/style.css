@@ -194,3 +194,13 @@ h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
 @media (max-width:860px){.research-intro{grid-template-columns:1fr}}
 .pi-service{margin:.2rem 0 1rem;padding-left:1.1rem;color:var(--ink-2)}
 .booking-callout{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:24px 0 8px}
+/* Research overview */
+.overview-fig{margin:28px 0 12px}
+.overview-fig img{width:100%;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+.overview-text{max-width:860px;margin:8px 0 8px}
+.overview-text .intro-lead{font-size:1.1rem;color:var(--ink)}
+.direction-list{padding-left:1.3rem;color:var(--ink-2);columns:2;column-gap:32px}
+.direction-list li{margin:.3rem 0}
+@media (max-width:700px){.direction-list{columns:1}}
+.key-papers{font-size:.9rem;color:var(--muted);margin-top:.6rem}
+.thrust[id]{scroll-margin-top:80px}

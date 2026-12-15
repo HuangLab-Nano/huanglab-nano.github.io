@@ -4,72 +4,101 @@ title: Research
 eyebrow: What we do
 permalink: /research/
 ---
-<div class="research-intro">
-  <div>
-    <p class="intro-lead">Conventional luminescent probes need short-wavelength excitation and emit within nanoseconds, which limits tissue penetration and drowns signals in autofluorescence. We design nanomaterials with unconventional luminescence — anti-Stokes upconversion and super-long persistent luminescence — to overcome both limits.</p>
-    <p>Our work connects three steps: versatile engineering of nanomaterials, unconventional optical properties, and new biomedical applications. It runs along three thrusts:</p>
-    <ul>
-      <li><strong>Thrust 1:</strong> heterostructured upconversion nanocrystals for NIR optogenetics.</li>
-      <li><strong>Thrust 2:</strong> uniform persistent luminescence nanocrystals for ultrasensitive imaging.</li>
-      <li><strong>Thrust 3:</strong> AI-assisted and autonomous nanomaterials synthesis.</li>
-    </ul>
-  </div>
-  <figure class="thrust-fig"><img src="{{ '/assets/img/research-outline.jpg' | relative_url }}" alt="Research overview"></figure>
+<figure class="overview-fig">
+  <img src="{{ '/assets/img/research-overview.jpg' | relative_url }}" alt="Research overview: luminescent nanomaterials at the centre, linked to synthetic inorganic chemistry, discovery of novel nano-optics, advanced biomedical application and automated nanocrystal synthesis">
+</figure>
+
+<div class="overview-text">
+  <p class="intro-lead">Our research centres on <strong>luminescent nanomaterials</strong>. Conventional luminescent probes need short-wavelength excitation and emit within nanoseconds, which limits tissue penetration and drowns signals in autofluorescence. We design lanthanide-based nanocrystals with unconventional luminescence, such as anti-Stokes upconversion and super-long persistent luminescence, to overcome both limits.</p>
+  <p>The work runs along four connected directions:</p>
+  <ol class="direction-list">
+    <li><a href="#synthesis">Synthetic inorganic chemistry</a></li>
+    <li><a href="#nano-optics">Discovery of novel nano-optics</a></li>
+    <li><a href="#biomedical">Advanced biomedical application</a></li>
+    <li><a href="#automated">Automated and AI-driven fluidic synthesis</a></li>
+  </ol>
 </div>
 
-<div class="thrust">
+<div class="thrust" id="synthesis">
   <div>
-    <span class="tag tag-violet">Thrust 1</span>
-    <h2 style="margin-top:.4rem">Heterostructured upconversion nanocrystals for NIR optogenetics</h2>
-    <p>Upconversion nanoparticles (UCNPs) absorb two or more low-energy NIR photons and emit one higher-energy photon, so deep-penetrating NIR light can trigger processes that normally need visible or UV light. We control nucleation and growth to tune size and morphology, use Lu<sup>3+</sup>-based hosts for thick, defect-free shells, and design core–shell architectures and dye sensitizers that defeat concentration quenching and channel energy where it is needed.</p>
+    <span class="tag tag-violet">Direction 1</span>
+    <h2 style="margin-top:.4rem">Synthetic inorganic chemistry</h2>
+    <p>Precise control over how nanocrystals nucleate and grow is the foundation of everything we do. We tune size, phase and morphology by separating nucleation from growth, use Lu<sup>3+</sup> doping to make big cores and thick, defect-free shells, and build core–shell heterostructures by three-dimensional colloidal controlled growth.</p>
     <ul>
-      <li><strong>Controllable synthesis</strong> of uniform lanthanide nanocrystals and core–shell heterostructures.</li>
-      <li><strong>Directional energy transfer</strong> in dye-sensitized LiLuF<sub>4</sub> nanocrystals for record brightness.</li>
-      <li><strong>Biofunctionalization</strong> with silica/PEG, mesoporous silica and TiO<sub>2</sub> shells for delivery and photodynamic therapy.</li>
-      <li><strong>NIR optogenetics</strong> for wireless, spatiotemporally precise control of CAR T-cell immunotherapy.</li>
-      <li><strong>Collective emission</strong>, including room-temperature upconverted superfluorescence.</li>
+      <li><strong>Controllable nanocrystal growth</strong> of uniform lanthanide nanocrystals.</li>
+      <li><strong>Heterostructured nanocrystals</strong> with tailored shells that defeat concentration quenching.</li>
+      <li><strong>Surface engineering</strong> with dense silica and other shells for stability and further function.</li>
     </ul>
+    <p class="key-papers">Key papers:
+      <a href="https://doi.org/10.1039/c5tc00817d"><em>J. Mater. Chem. C</em> 3, 10267 (2015)</a> ·
+      <a href="https://doi.org/10.1021/acs.nanolett.0c04940"><em>Nano Lett.</em> 21, 4903 (2021)</a>
+    </p>
   </div>
-  <figure class="thrust-fig"><img src="{{ '/assets/img/licar-t.jpg' | relative_url }}" alt="NIR optogenetics"><figcaption>Extending optogenetic excitation to the NIR for wirelessly controlled CAR T-cell immunotherapy.</figcaption></figure>
-</div>
-<div class="figs">
-  <figure><img src="{{ '/assets/img/massive-shell-coating.jpg' | relative_url }}" alt=""><figcaption>Lu<sup>3+</sup> enables massive shell coating and brighter upconversion.</figcaption></figure>
-  <figure><img src="{{ '/assets/img/concentration-quenching.jpg' | relative_url }}" alt=""><figcaption>Heterostructures overcome concentration quenching.</figcaption></figure>
-  <figure><img src="{{ '/assets/img/superfluorescence.jpg' | relative_url }}" alt=""><figcaption>Room-temperature superfluorescence from Nd-doped nanocrystals.</figcaption></figure>
+  <figure class="thrust-fig"><img src="{{ '/assets/img/massive-shell-coating.jpg' | relative_url }}" alt="Lu-based shell coating"><figcaption>Lu<sup>3+</sup> enables massive shell coating and brighter upconversion.</figcaption></figure>
 </div>
 <div class="figs two">
+  <figure><img src="{{ '/assets/img/concentration-quenching.jpg' | relative_url }}" alt=""><figcaption>Heterostructures overcome concentration quenching.</figcaption></figure>
   <figure><img src="{{ '/assets/img/dense-silica.jpg' | relative_url }}" alt=""><figcaption>Uniform dense-silica shells on upconversion nanocrystals.</figcaption></figure>
+</div>
+
+<div class="thrust reverse" id="nano-optics">
+  <div>
+    <span class="tag tag-teal">Direction 2</span>
+    <h2 style="margin-top:.4rem">Discovery of novel nano-optics</h2>
+    <p>Well-made nanocrystals reveal optical behaviour that was thought out of reach. We observed upconverted superfluorescence at room temperature, where excited ions emit together as one large dipole. We also store light in engineered traps and release it as afterglow lasting seconds to days, and boost that persistent luminescence through trap engineering, core–shell structures and dye sensitization.</p>
+    <ul>
+      <li><strong>Room-temperature upconverted superfluorescence</strong> from Nd<sup>3+</sup>-doped nanocrystals.</li>
+      <li><strong>Persistent luminescence</strong>, including Li<sup>+</sup> trap engineering in rare-earth-free Zn<sub>2</sub>GeO<sub>4</sub>:Mn<sup>2+</sup>.</li>
+      <li><strong>Light and X-ray charging</strong> of afterglow for orthogonal anti-counterfeiting.</li>
+    </ul>
+    <p class="key-papers">Key papers:
+      <a href="https://doi.org/10.1038/s41566-022-01060-5"><em>Nat. Photon.</em> 16, 737 (2022)</a> ·
+      <a href="https://doi.org/10.1002/adfm.202009920"><em>Adv. Funct. Mater.</em> 31, 2009920 (2021)</a>
+    </p>
+  </div>
+  <figure class="thrust-fig"><img src="{{ '/assets/img/superfluorescence.jpg' | relative_url }}" alt="Room-temperature superfluorescence"><figcaption>Room-temperature upconverted superfluorescence from Nd-doped nanocrystals.</figcaption></figure>
+</div>
+<div class="figs">
+  <figure><img src="{{ '/assets/img/persistent-luminescence-analog.jpg' | relative_url }}" alt=""><figcaption>Persistent luminescence: energy storage and release for afterglow free of real-time excitation.</figcaption></figure>
+  <figure><img src="{{ '/assets/img/li-doped-zn2geo4.jpg' | relative_url }}" alt=""><figcaption>Li<sup>+</sup> trap engineering enhances persistent luminescence in Zn<sub>2</sub>GeO<sub>4</sub>:Mn<sup>2+</sup>.</figcaption></figure>
+  <figure><img src="{{ '/assets/img/enhancing-persistent-luminescence.jpg' | relative_url }}" alt=""><figcaption>Trap engineering, core–shell structures and dye sensitization boost afterglow.</figcaption></figure>
+</div>
+
+<div class="thrust" id="biomedical">
+  <div>
+    <span class="tag tag-red">Direction 3</span>
+    <h2 style="margin-top:.4rem">Advanced biomedical application</h2>
+    <p>Deep-penetrating NIR light and autofluorescence-free afterglow open new ways to sense and treat disease. Upconversion nanoparticles turn 980 nm NIR light into blue light that switches engineered CAR T cells on and off, giving wireless, spatiotemporally precise control of immunotherapy. Persistent luminescence lets us collect signals after excitation stops, for ultrasensitive bioimaging and imaging-guided surgery.</p>
+    <ul>
+      <li><strong>UCNP-mediated wireless control of immunotherapy</strong> with light-switchable CAR T cells (LiCAR-T).</li>
+      <li><strong>Ultrasensitive bioimaging</strong> and luminescence-guided tumour surgery.</li>
+      <li><strong>Biofunctionalization</strong> for bioconjugation, drug and gene delivery and photodynamic therapy.</li>
+    </ul>
+    <p class="key-papers">Key papers:
+      <a href="https://doi.org/10.1038/s41565-021-00982-5"><em>Nat. Nanotechnol.</em> 16, 1424 (2021)</a> ·
+      <a href="https://doi.org/10.1002/anie.202101492"><em>Angew. Chem. Int. Ed.</em> 60, 15886 (2021)</a>
+    </p>
+  </div>
+  <figure class="thrust-fig"><img src="{{ '/assets/img/licar-t.jpg' | relative_url }}" alt="NIR optogenetics for CAR T-cell immunotherapy"><figcaption>Extending optogenetic excitation to the NIR for wirelessly controlled CAR T-cell immunotherapy.</figcaption></figure>
+</div>
+<div class="figs">
+  <figure><img src="{{ '/assets/img/background-free.jpg' | relative_url }}" alt=""><figcaption>Persistent luminescence avoids autofluorescence for ultrasensitive detection.</figcaption></figure>
+  <figure><img src="{{ '/assets/img/plnp-guided-surgery.jpg' | relative_url }}" alt=""><figcaption>Persistent-luminescence imaging for guided tumour surgery.</figcaption></figure>
   <figure><img src="{{ '/assets/img/biocompatibility.jpg' | relative_url }}" alt=""><figcaption>Biocompatibility: silica/PEG-coated UCNPs.</figcaption></figure>
+</div>
+<div class="figs two">
   <figure><img src="{{ '/assets/img/bioconjugation.jpg' | relative_url }}" alt=""><figcaption>Versatile surface chemistry (COOH, NH<sub>2</sub>, folic acid, antibody, protein, DNA) for bioconjugation.</figcaption></figure>
   <figure><img src="{{ '/assets/img/drug-gene-delivery.jpg' | relative_url }}" alt=""><figcaption>Mesoporous silica for drug/gene delivery and TiO<sub>2</sub> coating for photodynamic therapy.</figcaption></figure>
 </div>
 
-<div class="thrust reverse">
+<div class="thrust reverse" id="automated">
   <div>
-    <span class="tag tag-teal">Thrust 2</span>
-    <h2 style="margin-top:.4rem">Uniform persistent luminescence nanocrystals for ultrasensitive imaging</h2>
-    <p>Persistent luminescence nanoparticles (PLNPs) store excitation energy in traps and release it as afterglow lasting seconds to days. Because signals are collected after excitation stops, tissue autofluorescence disappears. We grow uniform, core–shell PLNPs with tunable morphology and boost afterglow through trap engineering and dye sensitization.</p>
-    <ul>
-      <li><strong>Heterostructured PLNPs</strong> by three-dimensional colloidal controlled growth.</li>
-      <li><strong>Brighter, rechargeable afterglow</strong> through trap engineering, shells and dye sensitization.</li>
-      <li><strong>Background-free bioimaging and biosensing</strong>, including luminescence-guided tumour surgery.</li>
-      <li><strong>Rapid microwave-assisted synthesis</strong> of persistent phosphors.</li>
-    </ul>
-  </div>
-  <figure class="thrust-fig"><img src="{{ '/assets/img/background-free.jpg' | relative_url }}" alt="Background-free imaging"><figcaption>Persistent luminescence avoids autofluorescence for ultrasensitive detection.</figcaption></figure>
-</div>
-<div class="figs two">
-  <figure><img src="{{ '/assets/img/persistent-luminescence-analog.jpg' | relative_url }}" alt=""><figcaption>Persistent luminescence: energy storage and release for afterglow free of real-time excitation.</figcaption></figure>
-  <figure><img src="{{ '/assets/img/li-doped-zn2geo4.jpg' | relative_url }}" alt=""><figcaption>Li<sup>+</sup> trap engineering enhances persistent luminescence in rare-earth-free Zn<sub>2</sub>GeO<sub>4</sub>:Mn<sup>2+</sup>.</figcaption></figure>
-  <figure><img src="{{ '/assets/img/enhancing-persistent-luminescence.jpg' | relative_url }}" alt=""><figcaption>Trap engineering, core–shell PLNPs and dye sensitization boost afterglow.</figcaption></figure>
-  <figure><img src="{{ '/assets/img/plnp-guided-surgery.jpg' | relative_url }}" alt=""><figcaption>Persistent-luminescence imaging for guided tumour surgery.</figcaption></figure>
-</div>
-
-<div class="thrust">
-  <div>
-    <span class="tag tag-amber">Thrust 3</span>
-    <h2 style="margin-top:.4rem">AI-assisted and autonomous nanomaterials synthesis</h2>
-    <p>With the University of Toronto's Acceleration Consortium, we build self-driving laboratories that make, measure and optimize luminescent nanocrystals in closed loop. Our modular platform has automated the synthesis of CsPb(Cl/Br/I)<sub>3</sub> perovskite nanocrystals, and we are extending automated, microwave and microfluidic workflows to lanthanide nanocrystals and greener, more resource-efficient use of rare earths.</p>
+    <span class="tag tag-amber">Direction 4</span>
+    <h2 style="margin-top:.4rem">Automated and AI-driven fluidic synthesis of lanthanide-based nanocrystals</h2>
+    <p>With the University of Toronto's Acceleration Consortium, we build self-driving laboratories that make, measure and optimize luminescent nanocrystals in closed loop. Our modular platform links automated fluid delivery, reaction and in-line characterization, and has automated the synthesis of CsPb(Cl/Br/I)<sub>3</sub> perovskite nanocrystals with tunable emission. We are extending these automated, microwave and microfluidic workflows to lanthanide nanocrystals and to greener, more resource-efficient use of rare earths.</p>
+    <p class="key-papers">Key paper:
+      <a href="https://doi.org/10.1021/acs.nanolett.5c05581"><em>Nano Lett.</em> 26, 517 (2026)</a>
+    </p>
   </div>
   <figure class="thrust-fig"><img src="{{ '/assets/img/hl-nanolett-2026.jpg' | relative_url }}" alt="Modular self-driving lab"><figcaption>A modular self-driving lab for automated synthesis of CsPb(Cl/Br/I)<sub>3</sub> perovskite nanocrystals (<em>Nano Letters</em> 2026).</figcaption></figure>
 </div>
