@@ -194,7 +194,7 @@ h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
 @media (max-width:860px){.research-intro{grid-template-columns:1fr}}
 .pi-service{margin:.2rem 0 1rem;padding-left:1.1rem;color:var(--ink-2)}
 .booking-callout{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:24px 0 8px}
-/* Thrust 1 figures: 2 rows x 3, equal height per row, no frames, caption right under each figure */
+/* Thrust 1 figures: 3 rows x 2, equal height per row, no frames, caption right under each figure */
 .fig-rows{margin:12px 0 8px}
 .fig-row{display:flex;gap:20px;align-items:flex-start;margin-bottom:24px}
 .fig-row figure{margin:0;min-width:0}
