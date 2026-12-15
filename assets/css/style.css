@@ -194,3 +194,8 @@ h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
 @media (max-width:860px){.research-intro{grid-template-columns:1fr}}
 .pi-service{margin:.2rem 0 1rem;padding-left:1.1rem;color:var(--ink-2)}
 .booking-callout{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:24px 0 8px}
+/* Thrust 1 figure pairs: 3 rows x 2 columns, no frames, caption right under each figure */
+.figs.pairs{grid-template-columns:repeat(2,1fr);gap:28px 24px;align-items:start}
+.figs.pairs img{border:0;border-radius:0;aspect-ratio:auto;width:100%;height:auto;object-fit:initial;background:transparent;display:block}
+.figs.pairs figcaption{margin-top:6px}
+@media (max-width:560px){.figs.pairs{grid-template-columns:1fr}}
