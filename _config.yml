@@ -10,9 +10,18 @@ linkedin: "https://www.linkedin.com/in/kai-huang-672947b5"
 booking_url: "https://huanglab-nano.github.io/Lab-instrument-booking/"
 address: "184 College Street, Toronto, ON M5S 3E4, Canada"
 scholar: "https://scholar.google.com/citations?user=9mn2XEEAAAAJ&hl=en"
-mse_profile: "https://mse.utoronto.ca/?p=25790"
+mse_profile: "https://mse.utoronto.ca/faculty-staff/professors/huang-kai/"
 url: "https://huanglab-nano.github.io"
 baseurl: ""
+lang: en
+logo: /assets/img/logo/icon-512.png
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope: { path: "" }
+    values:
+      image: /assets/img/lab-overview-v6.jpg
 markdown: kramdown
 exclude: [README.md, EDITING.md, Gemfile, Gemfile.lock, vendor]
 nav:
