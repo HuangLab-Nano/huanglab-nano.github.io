@@ -21,8 +21,8 @@ h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
 .header-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:12px;color:var(--ink)}
 .brand:hover{text-decoration:none}
-.brand-dot{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 50% 50%,var(--violet) 0 26%,var(--teal) 27% 60%,rgba(0,163,163,.15) 61%);box-shadow:0 0 18px rgba(0,163,163,.45)}
-.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-logo{display:block;height:48px;width:auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.15;padding-left:14px;border-left:1px solid var(--line)}
 .brand-text strong{font-size:1.05rem}
 .brand-text small{font-size:.75rem;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
 .site-nav{display:flex;gap:4px}
@@ -30,6 +30,8 @@ h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
 .site-nav a:hover{background:var(--bg-soft);text-decoration:none}
 .site-nav a.active{color:var(--teal);background:rgba(0,163,163,.08)}
 .nav-toggle,.nav-burger{display:none}
+@media (min-width:861px) and (max-width:1080px){.brand-text{display:none}}
+@media (max-width:440px){.brand-logo{height:42px}.brand-text{display:none}}
 @media (max-width:860px){
   .nav-burger{display:flex;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
   .nav-burger span{width:22px;height:2px;background:var(--ink)}
