@@ -8,7 +8,12 @@
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/logo/favicon.svg' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/logo/favicon-32.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/logo/apple-touch-icon.png' | relative_url }}">
-  {% seo title=false %}
+  {% capture seo_tags %}{% seo title=false %}{% endcapture %}
+  {% assign og_parts = seo_tags | split: '<meta property="og:site_name" content="' %}
+  {% if og_parts.size > 1 %}{% assign og_rest = og_parts[1] | split: '" />' %}{% assign og_tail = og_rest | shift | join: '" />' %}{% assign seo_tags = og_parts[0] | append: '<meta property="og:site_name" content="' | append: site.site_name | append: '" />' | append: og_tail %}{% endif %}
+  {% if page.url == "/" %}{% assign ld_parts = seo_tags | split: '<script type="application/ld+json">' %}{% if ld_parts.size > 1 %}{% assign ld_rest = ld_parts[1] | split: '</script>' %}{% assign ld_tail = ld_rest | shift | join: '</script>' %}{% assign seo_tags = ld_parts[0] | append: ld_tail %}{% endif %}{% endif %}
+  {{ seo_tags }}
+  {% if page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"{{ site.site_name }}","alternateName":["Huang Lab"],"url":"{{ site.url }}/"}</script>{% endif %}
 </head>
 <body>
   <header class="site-header">
