@@ -5,8 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/logo/favicon.svg' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/logo/favicon.svg' | relative_url }}?v=2">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/logo/favicon-32.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{{ '/assets/img/logo/favicon-48.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="96x96" href="{{ '/assets/img/logo/favicon-96.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/img/logo/favicon-192.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/logo/apple-touch-icon.png' | relative_url }}">
   {% capture seo_tags %}{% seo title=false %}{% endcapture %}
   {% assign og_parts = seo_tags | split: '<meta property="og:site_name" content="' %}
